@@ -1,17 +1,17 @@
-self.addEventListener('install', event => {
+self.addEventListener("install", event => {
     event.waitUntil(
-        caches.open('jessie-cache').then(cache => {
+        caches.open("jessie-cache").then(cache => {
             return cache.addAll([
-                'index.html',
-                'style.css',
-                'app.js',
-                'manifest.json'
+                "index.html",
+                "style.css",
+                "app.js",
+                "manifest.json"
             ]);
         })
     );
 });
 
-self.addEventListener('fetch', event => {
+self.addEventListener("fetch", event => {
     event.respondWith(
         caches.match(event.request).then(response => {
             return response || fetch(event.request);
