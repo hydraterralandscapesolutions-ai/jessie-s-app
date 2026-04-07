@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#8ecae6" />
+    <title>Jessie's App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="app">
+        <nav class="navbar">
+            <button onclick="navigate('home')">Home</button>
+            <button onclick="navigate('emotions')">Emotions</button>
+            <button onclick="navigate('hygiene')">Hygiene</button>
+            <button onclick="navigate('adventures')">Adventures</button>
+            <button onclick="navigate('calm')">Calm Tools</button>
+        </nav>
+
+        <section id="home" class="screen active">
+            <h1 class="title">Welcome to Jessie's App</h1>
+            <p class="subtitle">Learning, calm, and fun — all in one place.</p>
+        </section>
+
+        <section id="emotions" class="screen">
+            <h1>Emotions</h1>
+            <div id="emotion-cards"></div>
+        </section>
+
+        <section id="hygiene" class="screen">
+            <h1>Hygiene Routines</h1>
+            <div id="hygiene-list"></div>
+        </section>
+
+        <section id="adventures" class="screen">
+            <h1>Adventures</h1>
+            <div id="adventure-area"></div>
+        </section>
+
+        <section id="calm" class="screen">
+            <h1>Calm Tools</h1>
+            <div id="calm-tools"></div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
